@@ -1,5 +1,5 @@
 ---
-title: AI 與跨物種基因體學
+title: AI 與跨物種比較基因體學
 description: 以基因體語言模型，直接從 DNA 與蛋白質序列解讀基因活性，橫跨整個植物生命樹。
 icon: dna
 weight: 20
