@@ -1,5 +1,5 @@
 ---
-title: 大尺度生態區位
+title: 大尺度生態區位鑑定
 description: 描繪數千種植物的生存環境，並補足臺灣與東南亞的資料缺口。
 icon: globe
 weight: 10
