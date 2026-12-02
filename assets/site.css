@@ -385,3 +385,20 @@ section.home-hero .tagline { margin-top: 0; }
   .home-banner-img { object-position: 70% 100%; }
   section.home-hero { padding: 28px 0 36px; }
 }
+
+/* ===== Traditional Chinese pages ===== */
+html:lang(zh-Hant) {
+  --sans: "Inter", "Noto Sans TC", "PingFang TC", "Microsoft JhengHei", system-ui, sans-serif;
+  --serif: "Source Serif 4", "Noto Serif TC", "PMingLiU", Georgia, serif;
+}
+html:lang(zh-Hant) body { line-height: 1.75; }
+html:lang(zh-Hant) .eyebrow, html:lang(zh-Hant) h3.minor, html:lang(zh-Hant) .footer-head { letter-spacing: .04em; }
+html:lang(zh-Hant) .tagline, html:lang(zh-Hant) .home-banner-text h1 { letter-spacing: .02em; }
+.lang-switch {
+  display: grid; place-items: center; min-width: 34px; height: 34px; padding: 0 8px; flex: none;
+  border: 1px solid var(--line); border-radius: 999px; background: var(--surface);
+  color: var(--muted); font: 600 .8rem var(--sans); text-decoration: none;
+}
+.lang-switch:hover { color: var(--text); border-color: var(--blue); }
+.nobreak { display: inline-block; }
+.tagline { text-wrap: balance; }

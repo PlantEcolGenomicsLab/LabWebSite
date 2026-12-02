@@ -41,6 +41,20 @@ with a small ↓); otherwise it opens the paper's DOI.
 
 Create `content/news/YYYY-short-name.md` with `title`, `date` and an optional `description`.
 
+## Chinese (Traditional, Taiwan) version
+
+The site is bilingual: English at the root, 中文 under `/zh-tw/`, with a language switch in the
+top bar that goes to the same page in the other language.
+
+- **Pages:** each page has a Chinese twin with `.zh-tw` before `.md` (e.g. `join.md` →
+  `join.zh-tw.md`). A page without a twin simply has no Chinese version.
+- **Interface text** (buttons, headings, labels): `i18n/en.toml` and `i18n/zh-tw.toml`.
+- **Lab name, tagline, intro, banner text, menu:** under `[languages.en]` / `[languages.zh-tw]`
+  in `hugo.toml`.
+- **People:** optional `name_zh`, `role_zh`, `bio_zh`, `now_zh`, `label_zh` in `data/people.yaml`.
+- **Publications** stay in English (titles, authors, journals), as is usual for academic sites.
+- Use Taiwanese usage: 臺灣、基因體、定序、萃取、資料、軟體、人工智慧、品質、生態區位、保育.
+
 ## Local preview
 
 ```bash
