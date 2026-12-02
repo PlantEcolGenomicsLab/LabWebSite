@@ -1,55 +1,98 @@
 baseURL = 'https://plantecolgenomicslab.github.io/LabWebSite/'
-languageCode = 'en-us'
-title = 'Lab of Plant Ecological Genomics'
 disableKinds = ['taxonomy', 'term']
+defaultContentLanguage = 'en'
+defaultContentLanguageInSubdir = false
 
 [markup.goldmark.renderer]
   unsafe = true
 
-# Top navigation, in order.
-[menus]
-  [[menus.main]]
-    name = 'Research'
-    pageRef = '/research'
-    weight = 10
-  [[menus.main]]
-    name = 'People'
-    pageRef = '/people'
-    weight = 20
-  [[menus.main]]
-    name = 'Publications'
-    pageRef = '/publications'
-    weight = 30
-  [[menus.main]]
-    name = 'News'
-    pageRef = '/news'
-    weight = 40
-  [[menus.main]]
-    name = 'Join us'
-    pageRef = '/join'
-    weight = 50
+# Two languages: English at the site root, Traditional Chinese (Taiwan) under /zh-tw/.
+# A page is translated by adding a file with the same name plus .zh-tw (e.g. join.zh-tw.md).
+# Interface text lives in i18n/en.toml and i18n/zh-tw.toml.
+
+[languages]
+  [languages.en]
+    languageCode = 'en-US'
+    languageName = 'English'
+    title = 'Lab of Plant Ecological Genomics'
+    weight = 1
+    [languages.en.params]
+      short_name = 'Plant Ecological Genomics'
+      description = 'The Lab of Plant Ecological Genomics at the Biodiversity Research Center, Academia Sinica, Taiwan, studies how plants adapt to their environments across species and at genome scale.'
+      institution = 'Biodiversity Research Center, Academia Sinica'
+      location = 'Taipei, Taiwan'
+      tagline = 'How do plants adapt to the places they live, and can we predict what evolves next?'
+      intro = """
+We combine large-scale ecological data, comparative genomics across hundreds of plant species, and
+machine learning to understand how plants adapt to their environments, and to predict evolutionary
+innovation.
+"""
+      recruiting_text = 'We are hiring a wet-lab manager, and welcome PhD students, interns and postdoctoral fellows.'
+    [[languages.en.menus.main]]
+      name = 'Research'
+      pageRef = '/research'
+      weight = 10
+    [[languages.en.menus.main]]
+      name = 'People'
+      pageRef = '/people'
+      weight = 20
+    [[languages.en.menus.main]]
+      name = 'Publications'
+      pageRef = '/publications'
+      weight = 30
+    [[languages.en.menus.main]]
+      name = 'News'
+      pageRef = '/news'
+      weight = 40
+    [[languages.en.menus.main]]
+      name = 'Join us'
+      pageRef = '/join'
+      weight = 50
+
+  [languages.zh-tw]
+    languageCode = 'zh-Hant-TW'
+    languageName = '中文'
+    title = '植物生態基因體學研究室'
+    weight = 2
+    [languages.zh-tw.params]
+      short_name = '植物生態基因體學'
+      description = '中央研究院生物多樣性研究中心植物生態基因體學研究室，從跨物種與全基因體的尺度，探討植物如何適應環境。'
+      institution = '中央研究院生物多樣性研究中心'
+      location = '臺灣臺北'
+      tagline = '植物如何適應各自生長的環境？我們能否預測下一步的演化？'
+      intro = """
+我們結合大尺度的生態資料、橫跨數百種植物的比較基因體學與機器學習，探討植物如何適應環境，並預測演化上的創新。
+"""
+      recruiting_text = '我們正在招募濕實驗室管理員（專任研究助理），也歡迎博士生、大學部實習生與博士後研究學者加入。'
+    [[languages.zh-tw.menus.main]]
+      name = '研究'
+      pageRef = '/research'
+      weight = 10
+    [[languages.zh-tw.menus.main]]
+      name = '成員'
+      pageRef = '/people'
+      weight = 20
+    [[languages.zh-tw.menus.main]]
+      name = '著作'
+      pageRef = '/publications'
+      weight = 30
+    [[languages.zh-tw.menus.main]]
+      name = '最新消息'
+      pageRef = '/news'
+      weight = 40
+    [[languages.zh-tw.menus.main]]
+      name = '加入我們'
+      pageRef = '/join'
+      weight = 50
 
 [params]
-  short_name = 'Plant Ecological Genomics'
-  description = 'The Lab of Plant Ecological Genomics at the Biodiversity Research Center, Academia Sinica, Taiwan, studies how plants adapt to their environments across species and at genome scale.'
-  institution = 'Biodiversity Research Center, Academia Sinica'
   institution_url = 'https://biodiv.sinica.edu.tw/'
-  location = 'Taipei, Taiwan'
   email = 'shengkaihsu@as.edu.tw'
   github = 'https://github.com/PlantEcolGenomicsLab'
   pi_url = 'https://shengkaihsu.github.io/personal-website/'
 
-  # Home page header
-  tagline = 'How do plants adapt to the places they live, and can we predict what evolves next?'
-  intro = '''
-We combine large-scale ecological data, comparative genomics across hundreds of plant species, and
-machine learning to understand how plants adapt to their environments, and to predict evolutionary
-innovation.
-'''
-
   # Set to false to hide the "We're hiring" banner on the home page.
   recruiting = true
-  recruiting_text = 'We are hiring a wet-lab manager, and welcome PhD students, interns and postdoctoral fellows.'
 
   # The PI's name as it appears (bold) in data/cv.json author lists.
   pi_citation_name = '**Hsu, S.-K.**'

@@ -1,7 +1,7 @@
 {{ define "main" }}
 <header class="page-head">
   <div class="wrap">
-    <p class="eyebrow"><a href="{{ "news/" | relURL }}">News</a> · {{ .Date.Format "2 January 2006" }}</p>
+    <p class="eyebrow"><a href="{{ "news/" | relLangURL }}">{{ i18n "news" }}</a> · {{ .Date.Format (i18n "fullDate") }}</p>
     <h1>{{ .Title }}</h1>
     {{ with .Description }}<p class="tagline">{{ . }}</p>{{ end }}
   </div>

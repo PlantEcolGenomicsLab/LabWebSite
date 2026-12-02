@@ -10,24 +10,24 @@
   {{ with .Content }}<div class="prose page-body">{{ . }}</div>{{ end }}
   <div class="section-head">
     <p class="legend">
-      <span class="badge first">First</span> / <span class="badge first">Co-first</span> PI first or co-first author (<sup class="eq">*</sup>) ·
-      <span class="badge senior">Senior</span> PI last author
+      <span class="badge first">{{ i18n "first" }}</span> / <span class="badge first">{{ i18n "coFirst" }}</span> {{ i18n "legendFirst" }} (<sup class="eq">*</sup>) ·
+      <span class="badge senior">{{ i18n "senior" }}</span> {{ i18n "legendSenior" }}
     </p>
-    <div class="filter" role="group" aria-label="Filter publications">
-      <button type="button" data-filter="all" aria-pressed="true">All</button>
-      <button type="button" data-filter="first" aria-pressed="false">First &amp; co-first</button>
-      <button type="button" data-filter="senior" aria-pressed="false">Senior author</button>
+    <div class="filter" role="group" aria-label="{{ i18n "filterLabel" }}">
+      <button type="button" data-filter="all" aria-pressed="true">{{ i18n "filterAll" }}</button>
+      <button type="button" data-filter="first" aria-pressed="false">{{ i18n "filterFirst" }}</button>
+      <button type="button" data-filter="senior" aria-pressed="false">{{ i18n "filterSenior" }}</button>
     </div>
   </div>
 
   {{ with $cv.preprints }}
-  <h3 class="minor">Preprints</h3>
+  <h3 class="minor">{{ i18n "preprints" }}</h3>
   {{ partial "publist" . }}
   {{ end }}
-  <h3 class="minor">Peer-reviewed</h3>
+  <h3 class="minor">{{ i18n "peerReviewed" }}</h3>
   {{ partial "publist" $cv.publications }}
-  <p class="empty" hidden>No papers match this filter.</p>
-  {{ with $cv.updated }}<p class="legend">Synced from the PI's CV, last updated {{ . }}.</p>{{ end }}
+  <p class="empty" hidden>{{ i18n "noMatch" }}</p>
+  {{ with $cv.updated }}<p class="legend">{{ i18n "syncedFrom" }} {{ . }}</p>{{ end }}
 </main>
 <script>
   (function () {

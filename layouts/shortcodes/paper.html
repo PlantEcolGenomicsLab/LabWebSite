@@ -7,7 +7,7 @@
 {{- $id := print "pub-" (replaceRE `[^a-z0-9]+` "-" (lower $doi)) -}}
 {{- $local := in (.Page.Params.publications | default slice) $full -}}
 {{- if $local -}}
-<a class="paper-link local" href="#{{ $id }}" title="Jump to this paper in Related publications">{{ .Get "text" | markdownify }}</a>
+<a class="paper-link local" href="#{{ $id }}" title="{{ i18n "jumpToPaper" }}">{{ .Get "text" | markdownify }}</a>
 {{- else -}}
-<a class="paper-link" href="{{ $full }}" title="Open the paper">{{ .Get "text" | markdownify }}</a>
+<a class="paper-link" href="{{ $full }}" title="{{ i18n "openPaper" }}">{{ .Get "text" | markdownify }}</a>
 {{- end -}}

@@ -4,10 +4,10 @@
   <img class="home-banner-img" src="{{ "images/banner/home-2400.jpg" | relURL }}"
        srcset="{{ "images/banner/home-1200.jpg" | relURL }} 1200w, {{ "images/banner/home-2400.jpg" | relURL }} 2400w"
        sizes="100vw" width="2400" height="900"
-       alt="Illustration: desert, grassland, alpine and forest plants under a night sky where a family tree of plants is drawn as a constellation, with a glowing DNA helix along the ground">
+       alt="{{ i18n "bannerAlt" }}">
   <div class="wrap home-banner-text">
     <p class="eyebrow">{{ $p.institution }} · {{ $p.location }}</p>
-    <h1>{{ .Site.Title }}</h1>
+    <h1>{{ if eq .Site.Language.Lang "zh-tw" }}<span class="nobreak">{{ $p.short_name }}</span><span class="nobreak">{{ i18n "lab" }}</span>{{ else }}{{ .Site.Title }}{{ end }}</h1>
   </div>
 </header>
 
@@ -16,8 +16,8 @@
     <p class="tagline">{{ $p.tagline }}</p>
     <div class="lead">{{ $p.intro | markdownify }}</div>
     <div class="cta">
-      <a class="btn primary" href="{{ "research/" | relURL }}">Our research</a>
-      <a class="btn" href="{{ "join/" | relURL }}">Join us</a>
+      <a class="btn primary" href="{{ "research/" | relLangURL }}">{{ i18n "ourResearch" }}</a>
+      <a class="btn" href="{{ "join/" | relLangURL }}">{{ i18n "joinUs" }}</a>
     </div>
   </div>
 </section>
@@ -26,16 +26,16 @@
   {{ if $p.recruiting }}
   <aside class="banner">
     <span class="banner-dot" aria-hidden="true"></span>
-    <p><strong>We're hiring.</strong> {{ $p.recruiting_text }}</p>
-    <a href="{{ "join/" | relURL }}">Open positions →</a>
+    <p><strong>{{ i18n "hiring" }}</strong> {{ $p.recruiting_text }}</p>
+    <a href="{{ "join/" | relLangURL }}">{{ i18n "openPositions" }}</a>
   </aside>
   {{ end }}
 
   {{ with .Site.GetPage "/research" }}
   <section>
     <div class="section-head">
-      <h2>Research</h2>
-      <a class="more" href="{{ .RelPermalink }}">All research →</a>
+      <h2>{{ i18n "research" }}</h2>
+      <a class="more" href="{{ .RelPermalink }}">{{ i18n "allResearch" }}</a>
     </div>
     {{ partial "research-cards.html" .Pages.ByWeight }}
   </section>
@@ -45,8 +45,8 @@
     {{ with .Site.GetPage "/news" }}
     <section>
       <div class="section-head">
-        <h2>News</h2>
-        <a class="more" href="{{ .RelPermalink }}">All news →</a>
+        <h2>{{ i18n "news" }}</h2>
+        <a class="more" href="{{ .RelPermalink }}">{{ i18n "allNews" }}</a>
       </div>
       {{ partial "news-list.html" (first 4 .Pages.ByDate.Reverse) }}
     </section>
@@ -54,8 +54,8 @@
 
     <section>
       <div class="section-head">
-        <h2>Recent papers</h2>
-        <a class="more" href="{{ "publications/" | relURL }}">All publications →</a>
+        <h2>{{ i18n "recentPapers" }}</h2>
+        <a class="more" href="{{ "publications/" | relLangURL }}">{{ i18n "allPublications" }}</a>
       </div>
       <ul class="mini-pubs">
         {{ $cv := .Site.Data.cv }}

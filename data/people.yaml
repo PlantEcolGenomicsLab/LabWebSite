@@ -1,33 +1,44 @@
 # Lab members, shown on the People page in this order.
 # Photos: put a square image in static/images/people/ and set `photo`.
 # Groups with no members are hidden.
+# Chinese page: optional name_zh / role_zh / bio_zh / now_zh / label_zh fields; English is used when missing.
 groups:
   - name: Principal Investigator
+    name_zh: 研究室主持人
     members:
       - name: Sheng-Kai Hsu
         name_zh: 許聖凱
         role: Principal Investigator
+        role_zh: 研究室主持人
         photo: images/people/sheng-kai-hsu.jpg
         bio: >-
           Population, evolutionary and quantitative geneticist working across plants and animals.
           Previously a postdoc with Edward Buckler at Cornell University and a Ph.D. student with
           Christian Schlötterer at the
           Vienna Graduate School of Population Genetics.
+        bio_zh: >-
+          專長為族群遺傳學、演化遺傳學與數量遺傳學，研究對象橫跨植物與動物。曾於美國康乃爾大學
+          Edward Buckler 研究室擔任博士後研究員，並於奧地利維也納族群遺傳學博士學程（Vienna
+          Graduate School of Population Genetics）師從 Christian Schlötterer 取得博士學位。
         links:
-          - { label: Website, url: "https://shengkaihsu.github.io/personal-website/" }
+          - { label: Website, label_zh: 個人網站, url: "https://shengkaihsu.github.io/personal-website/" }
           - { label: Google Scholar, url: "https://scholar.google.com/citations?user=u_wofDgAAAAJ" }
           - { label: ORCID, url: "https://orcid.org/0000-0002-6942-7163" }
 
   - name: Postdoctoral researchers
+    name_zh: 博士後研究學者
     members: []
 
   - name: Graduate students
+    name_zh: 研究生
     members: []
 
   - name: Research assistants
+    name_zh: 研究助理
     members: []
 
   - name: Alumni
+    name_zh: 歷屆成員
     style: compact
     members: []
     # Example:

@@ -5,7 +5,7 @@
     var media = window.matchMedia('(prefers-color-scheme: dark)');
     function saved() { try { return localStorage.getItem('theme'); } catch (e) { return null; } }
     function sync() {
-      var label = root.classList.contains('is-dark') ? 'Switch to light mode' : 'Switch to dark mode';
+      var label = root.classList.contains('is-dark') ? btn.dataset.labelLight : btn.dataset.labelDark;
       btn.setAttribute('aria-label', label); btn.title = label;
     }
     btn.addEventListener('click', function () {
