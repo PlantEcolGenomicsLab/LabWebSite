@@ -12,7 +12,7 @@
         {{ if .co_first_author }}<span class="badge first">{{ i18n "coFirst" }}</span>{{ end }}
         {{ if .senior_author }}<span class="badge senior">{{ i18n "senior" }}</span>{{ end }}
       </p>
-      <p class="pub-authors">{{ replace .authors `\*` `<sup class="eq" title="{{ i18n "coFirstAuthor" }}">*</sup>` | markdownify }}</p>
+      <p class="pub-authors">{{ $sup := printf `<sup class="eq" title="%s">*</sup>` (i18n "coFirstAuthor") }}{{ replace .authors `\*` $sup | markdownify }}</p>
       <p class="pub-venue">{{ .venue | markdownify }}</p>
     </div>
   </li>
