@@ -35,7 +35,7 @@ disableKinds = ['taxonomy', 'term']
   institution = 'Biodiversity Research Center, Academia Sinica'
   institution_url = 'https://biodiv.sinica.edu.tw/'
   location = 'Taipei, Taiwan'
-  email = 'sh2246@cornell.edu'
+  email = 'shengkaihsu@as.edu.tw'
   github = 'https://github.com/PlantEcolGenomicsLab'
   pi_url = 'https://shengkaihsu.github.io/personal-website/'
 
